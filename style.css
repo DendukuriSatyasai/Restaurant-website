@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+body {
+  background-color: rgba(100, 59, 7, 0.664);
+  color: #333;
+  line-height: 1.6;
+  font-family:lucida bright;
+}
+ 
+header {
+  background-color:rgba(92, 6, 6, 0.716);
+  height: 20vh;
+  line-height:2.0;
+  color:white;
+  padding: 20px;
+  text-align: center;
+  
+  
+  } 
+header h1{
+  font-size:xx-large;
+}
+.hero{
+  background:url('Kshatriya Restaurants .jpg') no-repeat center center/cover;
+  height:80vh;
+  text-align:center;
+  font-size:xx-large;
+  
+}
+
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 2px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: yellow;
+}
+
+section {
+  padding: 30px;
+  max-width: 800px;
+  margin: auto;
+}
+
+#menu .menu-item {
+  background: burlywood;
+  padding: 30px;
+  margin: 30px 0;
+  border-left: 5px solid rgba(92, 6, 6, 0.716);
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: rgba(92, 6, 6, 0.716);
+  color: white;
+}
